@@ -1,0 +1,5 @@
+# artifacts from local builds
+*.asar
+*.zip
+node_modules/
+dist/
